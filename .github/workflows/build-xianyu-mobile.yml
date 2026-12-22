@@ -16,14 +16,14 @@ jobs:
           node-version: '24'
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
 
       - name: Install dependencies
         working-directory: xianyu-mobile
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Generate Android project if missing
         working-directory: xianyu-mobile
